@@ -39,7 +39,7 @@ class MainActivity : ComponentActivity() {
                     ) {
                         GestionnaireText(
                             text1 = stringResource(R.string.text1_text),
-                            text2 = "Nice work!"
+                            text2 = stringResource(R.string.text2_text)
                         )
                     }
                 }
@@ -81,8 +81,8 @@ fun GestionnaireText(text1: String, text2: String) {
 fun GestionnairePreview() {
     GestionnaireDeTachesTheme {
         GestionnaireText(
-            text1 = "All tasks completed",
-            text2 = "Nice work!"
+            text1 = stringResource(R.string.text1_text),
+            text2 = stringResource(R.string.text2_text)
         )
     }
 }

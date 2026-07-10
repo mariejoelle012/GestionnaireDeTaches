@@ -1,4 +1,5 @@
 <resources>
     <string name="app_name">Gestionnaire de taches</string>
     <string name="text1_text">All tasks completed</string>
+    <string name="text2_text">Nice work!</string>
 </resources>
